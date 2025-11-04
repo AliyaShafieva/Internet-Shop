@@ -5,10 +5,36 @@
     
 }
 
-<div class="text-center">
+<div class="product-container">
+    @foreach (Product item in Model)
+    {
+        <div class="product-tile">
+            <div class="product-image">
+                <img src="@Url.Content(item.Image)" alt="@item.Model" />
+            </div>
+            <div class="product-details">
+                <h2>@item.Brand @item.Model</h2>
+                <p>@item.Description</p>
+                <div class="button-container">
+                    <a href="@Url.Action("Details", "Home", new { id = item.Id })" class="btn btn-details">Подробнее</a>
+                </div>
+            </div>
+            <div class="action-container">
+                <div class="price-container">
+                    <span class="price">@item.Price ₽</span>
+                </div>
+                <div class="button-container">
+                    <a href="@Url.Action("Details", "Home", new { id = item.Id })" class="btn btn-buy">Купить</a>
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+@* <div class="text-center">
     <h1 class="display-4">Welcome</h1>
     <p></p>
-</div>
+</div> *@
 
 @* 
 <p>Идентификатор: @Model.First().Id</p>
@@ -20,7 +46,7 @@
 <p>Картинка: @Model.First().Image</p>
 
  *@
-@foreach (Product item in Model)
+@* @foreach (Product item in Model)
 {
     <div class="card">
         <div>Идентификатор: @item.Id</div>
@@ -31,4 +57,17 @@
         <div>Категория: @item.Category</div>
         <div>Картинка: @item.Image</div>
     </div>
-}
+} *@
+
+@* <div class="product-container">
+    @foreach (Product item in Model)
+    {
+        <div class="product-tile">
+            <img src="@item.Image" alt="@item.Model" />
+            <h2>@item.Brand @item.Model</h2>
+            <p>@item.Description</p>
+            <span class="price">@item.Price ₽</span>
+            <a href="@Url.Action("Details", "Home", new { id = item.Id })" class="btn btn-primary">Подробнее</a>
+        </div>
+    }
+</div> *@

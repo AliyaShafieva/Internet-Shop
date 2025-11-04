@@ -1,6 +1,26 @@
-﻿@model int 
+﻿@model Internet_Shop.Models.Product
 @{
     ViewData["Title"] = "Details";
 
 }
-<h1> @Model </h1>
+<h1>@Model.Brand @Model.Model</h1>
+
+<div class="details-container">
+    <div class="product-image">
+        <img src="@Url.Content(Model.Image)" alt="@Model.Model" />
+    </div>
+    <div class="product-info">
+        <p><strong>Описание:</strong> @Model.Description</p>
+        <p><strong>Цена:</strong> @Model.Price ₽</p>
+        <div class="button-container">
+            <a href="@Url.Action("Buy", "Home", new { id = Model.Id })" class="btn btn-buy">Купить</a>
+        </div>
+        <h3>Характеристики:</h3>
+        <p>@Model.Category</p>
+        <!-- Здесь могут быть другие характеристики, если они есть -->
+    </div>
+</div>
+
+<div class="button-container">
+    <a href="@Url.Action("Index", "Home")" class="btn btn-back">Назад к товарам</a>
+</div>

@@ -20,3 +20,113 @@ html {
 body {
   margin-bottom: 60px;
 }
+
+.btn-back {
+    display: inline-block; /* Дисплей в виде блока */
+    padding: 10px 15px; /* Отступы внутри кнопки */
+    border-radius: 5px; /* Закругленные углы */
+    text-align: center; /* Центрирование текста */
+    text-decoration: none; /* Убираем подчеркивание */
+    margin-top: 5px; /* Отступ сверху для кнопок */
+    background-color: #ddd; /* Цвет кнопки */
+    color: black; /* Цвет текста на кнопке */
+}
+
+    .btn-back:hover {
+        background-color: #5eabff; /* Цвет фона при наведении */
+    }
+
+.btn {
+    display: inline-block; /* Дисплей в виде блока */
+    padding: 5px 15px; /* Отступы внутри кнопки */
+    text-align: center; /* Центрирование текста */
+    text-decoration: none; /* Убираем подчеркивание */
+    cursor: pointer; /* Указатель при наведении */
+    transition: background-color 0.3s ease; /* Плавный переход цвета фона */
+}
+
+.btn-details {
+    background-color: #ddd; /* Цвет фона для кнопки "Подробнее" */
+    color: black; /* Цвет текста */
+    font-weight: bold; /* Жирный текст */
+    border-radius: 5px;
+}
+
+    .btn-details:hover {
+        background-color: #5eabff; /* Цвет фона при наведении */
+    }
+
+.btn-buy {
+    font-size: 19px;
+    background-color: #ffb500; /* Жёлтый цвет фона для кнопки "Купить" */
+    color: black; /* Цвет текста */
+    border-radius: 5px;
+}
+
+    .btn-buy:hover {
+        background-color: #ffc944; /* Цвет фона при наведении для кнопки "Купить" */
+    }
+
+.product-tile {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    width: 1000px; /* Ширина панели */
+    height: 250px;
+    margin: 15px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    display: flex; /* Используем flexbox для расположения */
+}
+
+.product-image {
+    flex: 0 0 250px; /* Фиксированная ширина для изображения */
+    display: flex; /* Flexbox для изображения */
+    margin-left: 15px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-right: 20px;
+    align-items: center; /* Центрируем изображение по вертикали */
+}
+
+    .product-image img {
+        width: 270px; /* Ширина изображения */
+        height: 230px; /* Высота изображения */
+        object-fit: contain; /* Масштабирует изображение, сохраняя пропорции */
+    }
+
+.product-details {
+    padding: 10px; /* Отступы для деталей продукта */
+    font-size: 15px;
+    flex-grow: 1; /* Позволяет занимать оставшееся пространство */
+    display: flex; /* Включаем flexbox для деталей */
+    flex-direction: column; /* Упорядочиваем элементы вертикально */
+}
+    .product-details h2 {
+        font-size: 25px; /* Размер шрифта для бренда и модели */
+        margin-top: 20px; /* Убираем отступы */
+        color: #333; /* Цвет текста */
+    }
+
+.action-container {
+    display: flex; /* Используем flexbox для выравнивания цены и кнопки */
+    flex-direction: column; /* Вертикальное расположение цены и кнопки */
+    justify-content: start; /* Центрируем содержимое по вертикали */
+    align-items: flex-start; /* Выравнивание по левому краю */
+    margin-top: 20px; /* Выравнивание блока действий вправо */
+    padding: 10px; /* Отступы для блока действий */
+}
+
+.price-container {
+    display: flex; /* Flexbox для цены */
+}
+
+.price {
+    font-size: 23px;
+    font-weight: bold;
+    color: #333; /* Цвет цены */
+    margin-bottom: 5px; /* Отступ между ценой и кнопкой */
+}
+
+.button-container {
+    margin-bottom: 10px;
+}

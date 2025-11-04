@@ -7,4 +7,8 @@
     <RootNamespace>Internet_Shop</RootNamespace>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Folder Include="wwwroot\Новая папка\" />
+  </ItemGroup>
+
 </Project>
