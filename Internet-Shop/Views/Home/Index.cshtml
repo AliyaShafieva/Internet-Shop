@@ -1,8 +1,34 @@
-﻿@{
+﻿@model List<Product>
+
+@{
     ViewData["Title"] = "Home Page";
+    
 }
 
 <div class="text-center">
     <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+    <p></p>
 </div>
+
+@* 
+<p>Идентификатор: @Model.First().Id</p>
+<p>Бренд: @Model.First().Brand</p>
+<p>Модель: @Model.First().Model</p>
+<p>Цена: @Model.First().Price</p>
+<p>Описание: @Model.First().Description</p>
+<p>Категория: @Model.First().Category</p>
+<p>Картинка: @Model.First().Image</p>
+
+ *@
+@foreach (Product item in Model)
+{
+    <div class="card">
+        <div>Идентификатор: @item.Id</div>
+        <div>Бренд: @item.Brand</div>
+        <div>Модель: @item.Model</div>
+        <div>Цена: @item.Price</div>
+        <div>Описание: @item.Description</div>
+        <div>Категория: @item.Category</div>
+        <div>Картинка: @item.Image</div>
+    </div>
+}
