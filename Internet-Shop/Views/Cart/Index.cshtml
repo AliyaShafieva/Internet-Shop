@@ -1,0 +1,28 @@
+﻿@model Cart
+
+<h1>Корзина</h1>
+
+<div class="product-container-cart">
+    @foreach (var item in Model.Items)
+    {
+        <div class="product-tile-cart">
+            <div class="product-image-cart">
+                <img src="@Url.Content(item.Product.Image)" alt="@item.Product.Model" />
+            </div>
+            <div class="product-details">
+                <h2>@item.Product.Brand @item.Product.Model</h2>
+                <div class="price-container-cart">
+                    <span class="price-cart">@item.Product.Price ₽</span>
+                </div>
+            </div>
+            <div class="action-container">
+                <button class="btn btn-adjust" onclick="updateQuantity('@item.Product.Id', -1)">-</button>
+                <input type="number" class="quantity-input" id="quantity-@item.Product.Id" value="@item.Count" readonly />
+                <button class="btn btn-adjust" onclick="updateQuantity('@item.Product.Id', 1)">+</button>
+            </div>
+        </div>
+    }
+</div>
+<div>
+    <h3>Итого: @Model.Sum ₽</h3>
+</div>

@@ -1,6 +1,6 @@
 ﻿namespace Internet_Shop.Models
 {
-    public class Product
+    public class ProductModel
     {
         public int Id { get; set; }
         public string Brand { get; set; }
@@ -15,7 +15,7 @@
             return $"Идентификатор: {Id}, Бренд: {Brand}, Модель: {Model}, Цена: {Price}, Описание: {Description}, Категория: {Category}, Изображение: {Image}";
         }
 
-        public Product(int id, string brand, string model, int price, string description, string category, string image)
+        public ProductModel(int id, string brand, string model, int price, string description, string category, string image)
         {
             Id = id;
             Brand = brand;
@@ -24,6 +24,11 @@
             Description = description;
             Category = category;
             Image = image;
+        }
+
+        public ProductModel()
+        {
+
         }
     }
 

@@ -113,6 +113,7 @@ body {
     justify-content: start; /* Центрируем содержимое по вертикали */
     align-items: flex-start; /* Выравнивание по левому краю */
     margin-top: 20px; /* Выравнивание блока действий вправо */
+    margin-right: 10px; 
     padding: 10px; /* Отступы для блока действий */
 }
 
@@ -124,9 +125,63 @@ body {
     font-size: 23px;
     font-weight: bold;
     color: #333; /* Цвет цены */
-    margin-bottom: 5px; /* Отступ между ценой и кнопкой */
+    margin-bottom: 10px; /* Отступ между ценой и кнопкой */
 }
 
 .button-container {
     margin-bottom: 10px;
 }
+
+.basket-icon {
+    margin-top: 10px; /* Отступ сверху */
+}
+
+.basket-image {
+    width: 40px; /* Ширина изображения */
+    height: 40px; /* Высота изображения */
+    margin-top: 10px;
+    margin-left: 25px;
+    display: inline-block; /* Непрерывный блок */
+}
+
+
+.product-tile-cart {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    width: 700px; /* Ширина панели */
+    height: 250px;
+    margin: 15px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    display: flex; /* Используем flexbox для расположения */
+}
+.product-image-cart img {
+    width: 270px; /* Ширина изображения */
+    height: 230px; /* Высота изображения */
+    object-fit: contain; /* Масштабирует изображение, сохраняя пропорции */
+    margin-right: 20px;
+    margin-left: 20px;
+}
+.btn-adjust {
+    cursor: pointer;
+    padding: 5px 10px;
+    margin: 0 5px;
+}
+
+.quantity-input {
+    width: 50px; /* Ширина поля для количества */
+    text-align: center;
+    margin: 0 5px;
+}
+
+.price-container-cart {
+    display: flex; /* Flexbox для цены */
+}
+
+.price-cart {
+    font-size: 23px;
+    font-weight: bold;
+    color: #333; /* Цвет цены */
+    margin-top: 25px; /* Отступ между ценой и кнопкой */
+}
+

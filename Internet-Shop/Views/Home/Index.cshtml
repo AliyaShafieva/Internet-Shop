@@ -1,4 +1,4 @@
-﻿@model List<Product>
+﻿@model List<ProductModel>
 
 @{
     ViewData["Title"] = "Home Page";
@@ -6,7 +6,8 @@
 }
 
 <div class="product-container">
-    @foreach (Product item in Model)
+   
+    @foreach (ProductModel item in Model)
     {
         <div class="product-tile">
             <div class="product-image">
@@ -25,6 +26,11 @@
                 </div>
                 <div class="button-container">
                     <a href="@Url.Action("Details", "Home", new { id = item.Id })" class="btn btn-buy">Купить</a>
+                </div>
+                <div class="basket-icon">
+                    <a href="@Url.Action("Add", "Cart", new { id = item.Id })">
+                        <img src="~/images/shopping-basket_97760.png" alt="Корзина" class="basket-image" />
+                    </a>
                 </div>
             </div>
         </div>

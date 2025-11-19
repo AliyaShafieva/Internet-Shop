@@ -1,3 +1,4 @@
+using Microsoft.EntityFrameworkCore;
 namespace Internet_Shop
 {
     public class Program
@@ -9,7 +10,15 @@ namespace Internet_Shop
             // Add services to the container.
             builder.Services.AddControllersWithViews();
 
+            builder.Services.AddDistributedMemoryCache();// добавляем IDistributedMemoryCache
+            builder.Services.AddSession();  // добавляем сервисы сессии
+
+            builder.Services.AddDbContext<InternetShopContext>(options =>
+                options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection"))); // Используйте вашу строку подключения
+
             var app = builder.Build();
+
+            app.UseSession();   // добавляем middleware для работы с сессиями
 
             // Configure the HTTP request pipeline.
             if (!app.Environment.IsDevelopment())
